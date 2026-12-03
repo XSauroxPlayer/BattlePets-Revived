@@ -2,6 +2,8 @@
 
 *[Read in English](README.md)*
 
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/xsauroxplayer)
+
 ![L'isola di Enchantia](docs/screenshot.png)
 
 **BattlePets** (Thom Robertson / Aggressive Game Designs, 1999), un gioco di ruolo in stile Pokémon in cui si
@@ -104,3 +106,7 @@ parte se `BattlePets.exe` è già in esecuzione. Variabili d'ambiente lette da `
 
 Il codice di questo repository è sotto [licenza MIT](LICENSE). BattlePets e i suoi dati appartengono ai rispettivi
 titolari dei diritti.
+
+## Supporto
+
+Questo progetto è gratuito. Se ti è utile, puoi [offrirmi un caffè su Ko-fi](https://ko-fi.com/xsauroxplayer).

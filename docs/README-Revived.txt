@@ -1,5 +1,6 @@
 ﻿BATTLEPETS - REVIVED
 https://github.com/XSauroxPlayer/BattlePets-Revived
+Support / Supporto: https://ko-fi.com/xsauroxplayer
 
 BattlePets 1.0 full version (Thom Robertson / Aggressive Game Designs, 1999) for Windows 10 and 11.
 No installation needed: run BattlePets.exe.

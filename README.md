@@ -2,6 +2,8 @@
 
 *[Leggi in italiano](README.it.md)*
 
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/xsauroxplayer)
+
 ![The island of Enchantia](docs/screenshot.png)
 
 **BattlePets** (Thom Robertson / Aggressive Game Designs, 1999), a monster-collecting RPG in the vein of Pokémon,
@@ -101,3 +103,7 @@ to start while `BattlePets.exe` is running. Environment variables read by `ddraw
 
 The code in this repository is under the [MIT License](LICENSE). BattlePets and its data belong to their rights
 holders.
+
+## Support
+
+This project is free. If it is useful to you, you can [buy me a coffee on Ko-fi](https://ko-fi.com/xsauroxplayer).
